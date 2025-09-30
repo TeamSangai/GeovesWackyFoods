@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "age=0,opened=false,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage0"
+    },
+    "age=0,opened=true,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage0"
+    },
+    "age=1,opened=false,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage1"
+    },
+    "age=1,opened=true,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage1"
+    },
+    "age=2,opened=false,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage2"
+    },
+    "age=2,opened=true,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage2"
+    },
+    "age=3,opened=false,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage3"
+    },
+    "age=3,opened=true,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage3"
+    },
+    "age=4,opened=false,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_stage4"
+    },
+    "age=4,opened=true,half=lower": {
+      "model": "wackyfoods:block/popcorn_crop_open"
+    },
+    "age=0,opened=false,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top"
+    },
+    "age=0,opened=true,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top"
+    },
+    "age=1,opened=false,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top"
+    },
+    "age=1,opened=true,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top"
+    },
+    "age=2,opened=false,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top"
+    },
+    "age=2,opened=true,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top"
+    },
+    "age=3,opened=false,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top3"
+    },
+    "age=3,opened=true,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top3"
+    },
+    "age=4,opened=false,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top4"
+    },
+    "age=4,opened=true,half=upper": {
+      "model": "wackyfoods:block/popcorn_crop_top_open"
+    }
+  }
+}
